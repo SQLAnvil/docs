@@ -319,7 +319,8 @@ All of these move together with the version bump — none are optional:
 
 1. **`sqlanvil-com`** — `whats-new.md` `## X.Y.Z` entry (BEFORE `release_github`;
    the script reads it), affected guide pages, reference regen if protos/JSDoc
-   changed (`regenerate_docs`).
+   changed (`bazel run //docs:update_reference` in the engine; it writes the 12
+   reference pages into the sibling `sqlanvil-com` checkout, `COM_REPO` overrides it).
 2. **Engine `AGENTS.md`** — version pins + new deltas (contributor-facing canonical).
 3. **`SQLAnvil/agent-skills`** (public repo, local checkout
    `~/projects-ivan/sqlanvil/agent-skills`) —

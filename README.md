@@ -28,5 +28,6 @@ Supabase, and MySQL/MariaDB.
 - `rename_checklist.md`, `rename_handoff.md` — artifacts from the Dataform → SQLAnvil rename
 - `claude-code.md` — using SQLAnvil with Claude Code (AI-agent authoring guidance)
 
-> Generated API/config reference is produced by `scripts/regenerate_docs` in the main repo and now
+> Generated API/config reference is produced by `bazel run //docs:update_reference` in the main
+> repo (`tools/docs/`, which replaced `scripts/regenerate_docs` at the upstream 3.2.0 sync) and
 > publishes **directly into `sqlanvil-com`** (no longer mirrored here).
